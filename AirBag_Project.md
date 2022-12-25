@@ -22,7 +22,7 @@
 
 Данное средство разработано в рамках лабораторных работ по дисциплине "Проектирование информационных систем":
 
-[Ссылка](https://github.com/Gorgeouskad/pokoleniechydes.github.io)
+[Ссылка](https://daniyani.github.io/tour-plan/)
 
 # Состав команды
 
